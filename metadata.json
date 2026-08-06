@@ -1,0 +1,6 @@
+{
+  "name": "صيدلية د. مينريت فائق رزق الله",
+  "description": "الموقع الرسمي لصيدلية د. مينريت فائق رزق الله في المحلة الكبرى - استشارات دوائية، تمريض منزلي، وتوصيل أدوية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
